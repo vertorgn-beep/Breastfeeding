@@ -1,4 +1,4 @@
-<!DOCTYPE html>C
+<!DOCTYPE html>
 <html lang="he" dir="rtl" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -73,11 +73,11 @@
 
         /* Glassmorphism Cards & Surfaces */
         .glass-card {
-            background: rgba(255, 255, 255, 0.78);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.95);
-            box-shadow: 0 20px 40px -15px rgba(10, 37, 64, 0.08);
+            background: rgba(255, 255, 255, 0.82);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.92);
+            box-shadow: 0 20px 40px -15px rgba(10, 37, 64, 0.10);
             transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
         }
 
@@ -199,8 +199,18 @@
 </head>
 <body class="antialiased selection:bg-teal-600 selection:text-white relative">
 
-    <!-- Ambient Decorative Background Orbs -->
-    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <!-- Fixed Full-Page Editorial Background Image & Ambient Orbs -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+        <!-- Maternal Care Background Photograph -->
+        <div
+            class="absolute inset-0 bg-cover bg-no-repeat scale-[1.02]"
+            style="background-image: url('./images/bg-maternal-care.jpg'); background-position: 22% center;"
+        ></div>
+        <!-- Soft Luminous Veil for Maximum Readability & Glassmorphism Depth -->
+        <div class="absolute inset-0 bg-gradient-to-l from-[#F8FAFC]/85 via-[#F8FAFC]/72 to-[#F8FAFC]/55"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/35 via-transparent to-[#F8FAFC]/65"></div>
+
+        <!-- Subtle Ambient Color Orbs -->
         <div class="absolute -top-32 -right-32 w-[32rem] h-[32rem] rounded-full bg-teal-500/10 blur-3xl animate-float-slow"></div>
         <div class="absolute top-1/3 -left-40 w-[36rem] h-[36rem] rounded-full bg-navy-900/10 blur-3xl animate-float"></div>
         <div class="absolute bottom-0 right-1/4 w-[28rem] h-[28rem] rounded-full bg-gold-500/10 blur-3xl"></div>
@@ -278,7 +288,7 @@
                         </h1>
 
                         <!-- Inspiring Subtitle -->
-                        <p class="text-lg sm:text-xl text-slate-600 leading-relaxed max-w-2xl font-normal">
+                        <p class="text-lg sm:text-xl text-slate-700 leading-relaxed max-w-2xl font-normal">
                             הזדמנות להעמיק בפרוטוקולים הקליניים המתקדמים ביותר, לחדד מיומנויות אבחון וניהול אתגרי הנקה מורכבים, ולחבר בין דיוק רפואי מבוסס ראיות לליווי רגשי, מחזק ומעצים של האם והיילוד.
                         </p>
 
@@ -322,7 +332,7 @@
                         </div>
 
                         <!-- Trust / Quick Stats -->
-                        <div class="pt-4 flex flex-wrap items-center gap-6 text-sm text-slate-600 font-medium">
+                        <div class="pt-4 flex flex-wrap items-center gap-6 text-sm text-slate-700 font-medium">
                             <div class="flex items-center gap-2">
                                 <span class="w-5 h-5 rounded-full bg-teal-600/15 text-teal-700 flex items-center justify-center text-xs font-bold">✓</span>
                                 <span>הנחיות עדכניות מבוססות ראיות (EBP)</span>
@@ -428,7 +438,7 @@
                     <h2 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900">
                         החיבור שבין <span class="text-teal-600">מקצועיות לרגישות</span>
                     </h2>
-                    <p class="mt-4 text-lg text-slate-600 leading-relaxed">
+                    <p class="mt-4 text-lg text-slate-700 leading-relaxed">
                         אחות מיומנת ומעודכנת היא המפתח להצלחת ההנקה בימים הקריטיים הראשונים ובהמשך הדרך. הסדנה מעניקה ביטחון קליני, אחידות בטיפול וכלים פרקטיים ליישום מיידי.
                     </p>
                 </div>
@@ -519,7 +529,7 @@
         </section>
 
         <!-- 4. Interactive Syllabus / Timeline Section (6 Modules) -->
-        <section id="syllabus" class="py-20 sm:py-24 bg-gradient-to-b from-slate-100/70 via-white to-slate-100/60 relative">
+        <section id="syllabus" class="py-20 sm:py-24 bg-gradient-to-b from-white/35 via-white/50 to-white/35 backdrop-blur-[2px] relative">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-3xl mx-auto mb-16 reveal">
                     <span class="inline-block px-4 py-1.5 rounded-full bg-navy-900/10 text-navy-900 font-bold text-sm mb-3">
